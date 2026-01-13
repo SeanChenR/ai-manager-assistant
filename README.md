@@ -1,6 +1,20 @@
 # AI Manager Assistant
 
-基於 A2UI 介面的郵件與行事曆管理助理。
+<div align="center">
+
+<p align="center">
+  <img src="assets/adk.png" alt="ADK" height="60"/>
+  <img src="assets/a2a.png" alt="A2A" height="60"/>
+  <img src="assets/a2ui.png" alt="A2UI" height="60"/>
+  <img src="assets/bun.png" alt="Bun" height="60"/>
+  <img src="assets/react.png" alt="React" height="60"/>
+  <img src="assets/copilotkit.png" alt="CopilotKit" height="60"/>
+  <img src="assets/tailwind-css.png" alt="Tailwind CSS" height="60"/>
+</p>
+
+</div>
+
+---
 
 ## 專案架構
 
@@ -56,11 +70,11 @@ GOOGLE_REFRESH_TOKEN=your_refresh_token
 ```bash
 cd backend
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
-python ./notebooks/get_refresh_token.py
+python ./utils/get_refresh_token.py
 
 or
 
-uv run python ./notebooks/get_refresh_token.py
+uv run python ./utils/get_refresh_token.py
 ```
 
 > 執行後會開啟瀏覽器進行 Google OAuth 授權，授權完成後會在終端顯示 refresh token。
